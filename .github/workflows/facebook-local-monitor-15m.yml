@@ -1,16 +1,9 @@
 name: Facebook Radom Watcher — 15 min (free)
 
+# Automatic monitoring paused at owner's request (2026-11-29).
+# Manual dispatch remains available for an intentional future restart.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "src/facebook_local_monitor.py"
-      - "src/facebook_notify.py"
-      - "config/facebook_local_monitor.json"
-      - ".github/workflows/facebook-local-monitor-15m.yml"
-  schedule:
-    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: read
